@@ -1,0 +1,4 @@
+auto-commits: true
+gitignore: false
+
+read: [~/.aider/agents/test_comment/CONVENTIONS.md]
