@@ -12,7 +12,7 @@ export AI_HOME
 echo "Using AI_HOME=$AI_HOME"
 
 bash $SCRIPT_DIR/claude_init.sh
-bash $SCRIPT_DIR/aider_init.sh
+bash $SCRIPT_DIR/cecli_init.sh
 bash $SCRIPT_DIR/start-claude_init.sh
 
 echo "AI environment initialized."

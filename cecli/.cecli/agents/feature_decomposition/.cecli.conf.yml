@@ -1,0 +1,6 @@
+auto-commits: true
+gitignore: false
+
+git-commit-verify: true
+
+read: [~/.cecli/agents/feature_decomposition/CONVENTIONS.md]
